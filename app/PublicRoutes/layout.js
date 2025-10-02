@@ -1,0 +1,20 @@
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
+import Chatbot from '@/components/Chatbot'; // <-- Naya Chatbot component import kiya
+
+export default function PublicLayout({ children }) {
+  // Ismein <html> ya <body> tags nahi hain, kyunki woh Root Layout se aa rahe hain.
+  return (
+    <>
+      <Header />
+      
+      <main className="flex-grow">
+        {children} {/* Aapke public pages (Home, About, etc.) ka content yahan dikhega */}
+      </main>
+      
+      <Footer />
+
+      <Chatbot /> {/* <-- CHATBOT COMPONENT YAHAN LAGA DIYA HAI */}
+    </>
+  );
+}
