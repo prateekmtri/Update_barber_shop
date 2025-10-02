@@ -1,6 +1,6 @@
-import Header from '@/components/Header';
-import Footer from '@/components/Footer';
-import Chatbot from '@/components/Chatbot'; // <-- Naya Chatbot component import kiya
+import Header from '../../components/header';
+import Footer from '../../components/footer';
+import Chatbot from '../../components/Chatbot'; // <-- Naya Chatbot component import kiya
 
 export default function PublicLayout({ children }) {
   // Ismein <html> ya <body> tags nahi hain, kyunki woh Root Layout se aa rahe hain.
